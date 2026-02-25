@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Andrea - Dado de Limpieza</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Tareas de Andrea</h1>
+            <button id="settings-btn" class="icon-btn" title="Ajustes">⚙️</button>
+        </header>
+
+        <main>
+            <div id="dice-container" class="dice">
+                <div id="dice-content" class="dice-content">
+                    <span id="dice-icon">🎲</span>
+                    <span id="dice-text">¿Qué toca hoy?</span>
+                </div>
+            </div>
+
+            <div id="message-container" class="message hidden"></div>
+
+            <button id="roll-btn" class="main-btn">¡A limpiar!</button>
+        </main>
+    </div>
+
+    <!-- Modal de configuración de tareas -->
+    <div id="settings-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Configurar Tareas</h2>
+            <p style="font-size:0.9rem; color:#666; margin-top:-10px;">Modifica el icono y la tarea.</p>
+            <div id="tasks-list-container">
+                <!-- Se inyectarán los inputs de cada tarea aquí -->
+            </div>
+            <div class="modal-actions">
+                <button id="close-settings-btn" class="close-btn">Cancelar</button>
+                <button id="save-settings-btn" class="save-btn">Guardar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

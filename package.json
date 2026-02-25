@@ -1,0 +1,13 @@
+{
+  "name": "andrea-app",
+  "version": "1.0.0",
+  "description": "Dado de limpieza Andrea",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}

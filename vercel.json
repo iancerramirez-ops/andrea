@@ -1,0 +1,13 @@
+{
+    "version": 2,
+    "name": "andrea",
+    "routes": [
+        {
+            "src": "/(.*)",
+            "headers": {
+                "cache-control": "public, max-age=0, must-revalidate"
+            },
+            "dest": "/$1"
+        }
+    ]
+}
